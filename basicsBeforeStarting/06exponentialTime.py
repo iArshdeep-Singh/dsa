@@ -6,6 +6,7 @@
 # Example: 
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 def generate_subset(arr):
     print("->")
     if len(arr) == 0:
@@ -26,6 +27,8 @@ def generate_subset(arr):
         result.append([arr[0]] + subset)
         print("---2-->", result, " result\n")
 =======
+=======
+>>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
 
 def generate_subset(arr):
     print("o1")
@@ -44,11 +47,15 @@ def generate_subset(arr):
         result.append(subset)
         result.append([arr[0]] + subset)
         print("result", result)
+<<<<<<< HEAD
+>>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
+=======
 >>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
     return result
 
 print(generate_subset([1, 2, 3]))
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 # def generate_combinations(n):
 #     if n == 0:
@@ -58,6 +65,8 @@ print(generate_subset([1, 2, 3]))
 
 # print(generate_combinations(3))
 
+=======
+>>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
 =======
 >>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
 
