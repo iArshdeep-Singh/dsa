@@ -5,6 +5,7 @@
 
 # Example: 
 
+<<<<<<< HEAD
 def generate_subset(arr):
     print("->")
     if len(arr) == 0:
@@ -24,10 +25,31 @@ def generate_subset(arr):
         print("---1-->", result, " result", arr)
         result.append([arr[0]] + subset)
         print("---2-->", result, " result\n")
+=======
+
+def generate_subset(arr):
+    print("o1")
+    if len(arr) == 0:
+        return [[]]
+    
+    print("o2", arr[1:])
+    smaller_subset = generate_subset(arr[1:])
+
+    print("o3", smaller_subset)
+
+    result = []
+
+    for subset in smaller_subset:
+        print("o4", subset)
+        result.append(subset)
+        result.append([arr[0]] + subset)
+        print("result", result)
+>>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
     return result
 
 print(generate_subset([1, 2, 3]))
 
+<<<<<<< HEAD
 # def generate_combinations(n):
 #     if n == 0:
 #         return 1
@@ -36,6 +58,8 @@ print(generate_subset([1, 2, 3]))
 
 # print(generate_combinations(3))
 
+=======
+>>>>>>> fffcdf50ea01ea169fad5160f66013384cf69c27
 
 # Here generate_subset function calls itself, creating many overlapping calculations.
 
